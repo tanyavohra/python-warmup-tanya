@@ -1,0 +1,9 @@
+list=[0,1,2,3,4,5]
+print(list[2:4])
+print(list[1:])
+print(list[:4])
+print(list[-1:])
+print(list[:-1])
+print()
+names=['a','x','q']
+print(dict(zip(list,names)))
